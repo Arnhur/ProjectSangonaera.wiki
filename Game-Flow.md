@@ -32,10 +32,4 @@ El juego está orientado a jugadores a los que les gusten los juegos survival ho
 
 **Types of Fun**
 
-Historia
-Suspense
-Investigar
-Sigilo
-Matar enemigos
-Magia
-Dificultad
+Historia, Suspense, Investigar, Sigilo, Matar enemigos, Magia, Dificultad.
