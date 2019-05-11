@@ -1,7 +1,3 @@
-**LOGO** 
-
-![Logo](https://github.com/Arnhur/GDD-ReBorn-/blob/master/ReBorn%20image.png)
-
 **Menú Principal**
 
 ![Menú principal](https://github.com/Arnhur/GDD-ReBorn-/blob/master/menu%20principal.jpg)
@@ -19,3 +15,7 @@ Opciones de Gráficos
 Opciones de Controles
 
 ![Controles](https://github.com/Arnhur/GDD-ReBorn-/blob/master/opciones%20controles.jpg)
+
+**Game Over**
+
+![Game over](https://github.com/Arnhur/GDD-ReBorn-/blob/master/game%20over.jpg)
