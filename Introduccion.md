@@ -1,6 +1,4 @@
 # Vision General
-
-***
 ## Tipo de juego:
 * Survival Horror
 ## Vista
@@ -36,11 +34,7 @@
 ## Lanzamiento
 * Indefinido
 # Gameplay
-
-***
 Tu objetivo es viajar a traves de multiples lugares asesinado todo lo que se te ponga en medio del camino con tal de asesinar a la bruja.
 Para ello, a medida que avanzas, conseguiras armas como espadas, guadañas, arcos y otros elementos para luchar y sobrevivir.
 # Sinopsis
-
-***
 Eres un mercenario que hace encargos a cambio de dinero. Un dia, te contrata un noble (al que salvas previamente) para hacer guardia en su mansión, sin embargo es una trampa de una bruja. A consecuencia de ello, cambias de idea para vengarte de la bruja a través de armas y otros materiales que te encuentres por el camino para asesinarla.
