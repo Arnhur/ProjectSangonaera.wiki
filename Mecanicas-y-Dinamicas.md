@@ -1,5 +1,4 @@
-El jugador a parte de movimiento libre podrá atacar ya sea con magia y armas y podrá interactuar con diferentes objetos y NPC’s.
-## Básicas mecánicas
+## Mecánicas Básicas
 * Atacar: el jugador puede atacar a los rivales con magia y sus armas.
 * Bloquear/ Esquivar/ Repeler ataques: el jugador puede defenderse utilizando los items mencionados anteriormente para evitar el máximo daño posible o repeler el ataque.
 * Correr: como ya lo dice la palabra, el jugador podrá correr para alcanzar enemigos o huir.
