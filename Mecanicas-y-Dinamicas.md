@@ -6,5 +6,5 @@ El jugador a parte de movimiento libre podrá atacar ya sea con magia y armas y 
 * Esconderse: como ya lo dice la palabra, el jugador podrá esconderse para huir de los enemigos.
 * Mirar: El jugador podrá mirar a sus alrededores unos 360º.
 
-## Dinámicos
+## Dinámicas
 * Contraataque: Si repeles/esquivas perfectamente el ataque, puedes contraatacar al enemigo y pillar con posibilidades con la guardia baja.
