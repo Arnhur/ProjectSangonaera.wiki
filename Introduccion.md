@@ -1,20 +1,20 @@
-# Visión General
-## Tipo de juego:
+## Visión General
+### Tipo de juego:
 * Survival Horror
-## Vista
+### Vista
 * FPS
-## Estética
+### Estética
 * 100% realismo
-## Adjetivos
+### Adjetivos
 * Medieval
 * Horror
 * Supervivencia
 * Fantasía
-## Gente Dirigida
+### Gente Dirigida
 * +18
-## Plataformas
+### Plataformas
 * PC
-## Requerimientos para jugar
+### Requerimientos para jugar
 **Mínimos**
 * Sistema operativo: Windows 7, Windows 8 y Windows 10
 * Procesador: Intel Core i5-4460 2.70GHz/AMD FX-6300 o superior.
@@ -30,12 +30,12 @@
 * Tarjeta Grafica: Nvidia GeForce GTX 960/AMD Radeon R9 280X o superior
 * DirectX 11
 * 40 GB de espacio libre en disco duro
-## Controladores
+### Controladores
 * Teclado y Ratón
-## Lanzamiento
+### Lanzamiento
 * Indefinido
-# Gameplay
+## Gameplay
 Tu objetivo es viajar a través de múltiples lugares asesinando todo lo que se te ponga en medio del camino con tal de asesinar a la bruja.
 Para ello, a medida que avanzas, conseguirás armas como espadas, guadañas, arcos y otros elementos para luchar y sobrevivir.
-# Sinopsis
+## Sinopsis
 Eres un mercenario que hace encargos a cambio de dinero. Un día, te contrata un noble (al que salvas previamente) para hacer guardia en su mansión, sin embargo es una trampa de una bruja. A consecuencia de ello, cambias de idea para vengarte de la bruja a través de armas y otros materiales que te encuentres por el camino para asesinarla.
