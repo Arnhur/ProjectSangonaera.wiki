@@ -1,8 +1,8 @@
-**Menú Principal**
+# **Menú Principal**
 
 ![Menú principal](https://github.com/Arnhur/GDD-ReBorn-/blob/master/menu%20principal.jpg)
 
-**Pantallas de Opciones**
+# **Pantallas de Opciones**
 
 Opciones Generales
 
@@ -16,6 +16,56 @@ Opciones de Controles
 
 ![Controles](https://github.com/Arnhur/GDD-ReBorn-/blob/master/opciones%20controles.jpg)
 
-**Game Over**
+# **Game Over**
 
 ![Game over](https://github.com/Arnhur/GDD-ReBorn-/blob/master/game%20over.jpg)
+
+
+
+# **Elementos Principales**
+
+## *Armas:*
+
+Espada
+
+Hacha
+
+Daga
+
+
+## *Magia:*
+
+Magia de sangre
+
+
+## *Estructuras:*
+
+Mansión
+
+Casas de pueblo
+
+Mazmorra
+
+
+## *Terreno:*
+
+Arboles
+
+Hierba
+
+Arbustos
+
+Rocas/Piedras
+
+Río
+
+Ciénaga 
+
+
+##  *Eventos y efectos:*
+
+*Detectado* Los enemigos avisarán a otros y atacaran al jugador (dependiendo del nivel puede causar el fallo de la misión)
+*Sin magia* El jugador podra usar magia pero en vez de gastar la barra de sangre empezara a gastar vida.
+
+
+
