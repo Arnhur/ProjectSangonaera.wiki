@@ -24,6 +24,7 @@ Para mejorar las habilidades y las armas el jugador deberá intercambiar una mon
 **Risk vs Reward**
 
 En algunos casos habrá alguna persecución en la cual el jugador podrá escoger entre dos opciones, una de ellas causándole la muerte/fallo del nivel. El jugador tendrá que escoger la opción que más convenga con un tiempo limitado si no se considerará fallo.
+El jugador en caso de quedarse sin magia podrá seguir usándola a coste de vida.
 
 
 **Type of Players**
