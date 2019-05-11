@@ -22,6 +22,7 @@
 * Tarjeta Gráfica: NVIDIA GeForce GTX 760 o AMD Radeon R7 260x con 2GB de vídeo RAM.
 * DirectX 11
 * 30 GB de espacio libre en disco duro.
+
 **Recomendados**
 * Sistema operativo: Windows 7, Windows 8 y Windows 10
 * Procesador: Intel Core i7-3770 o AMD FX-9590
