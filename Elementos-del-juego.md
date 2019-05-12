@@ -32,10 +32,18 @@ Hacha
 
 Daga
 
+Guadaña
+
 
 ## *Magia:*
 
 Magia de sangre
+
+Armas de Sangre
+
+## *Moneda:*
+
+Vial de sangre (Mejora de habilidades/magia)
 
 
 ## *Estructuras:*
@@ -45,6 +53,10 @@ Mansión
 Casas de pueblo
 
 Mazmorra
+
+Iglesia 
+
+Almacén
 
 
 ## *Terreno:*
@@ -62,11 +74,18 @@ Río
 Ciénaga 
 
 
+## *Vehículos:*
+
+Carro de caballos
+
+Balsa
+
 ##  *Eventos y efectos:*
 
 ***Detectado:*** Los enemigos avisarán a otros y atacaran al jugador (dependiendo del nivel puede causar el fallo de la misión)
 
 ***Sin magia:*** El jugador podrá usar magia pero en vez de gastar la barra de sangre empezara a gastar vida.
+
 
 
 
